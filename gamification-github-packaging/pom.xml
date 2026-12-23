@@ -24,7 +24,7 @@
   <parent>
     <groupId>io.meeds.gamification-github</groupId>
     <artifactId>gamification-github</artifactId>
-    <version>8.0.x-SNAPSHOT</version>
+    <version>8.0.0-20261223</version>
   </parent>
   <artifactId>gamification-github-packaging</artifactId>
   <packaging>pom</packaging>
