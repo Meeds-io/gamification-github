@@ -25,11 +25,11 @@
     <artifactId>addons-parent-pom</artifactId>
     <groupId>io.meeds.addons</groupId>
     <version>22-M01</version>
-    <relativePath />
+    <relativePath/>
   </parent>
   <groupId>io.meeds.gamification-github</groupId>
   <artifactId>gamification-github</artifactId>
-  <version>8.0.0-20261230</version>
+  <version>8.0.x-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>Gamification - Github Connector - Parent POM</name>
   <description>Meeds Add-on for github gamification add-on connector</description>
@@ -41,14 +41,14 @@
   <scm>
     <connection>scm:git:git://github.com/meeds-io/gamification-github.git</connection>
     <developerConnection>scm:git:git@github.com:meeds-io/gamification-github.git</developerConnection>
-    <tag>8.0.0-20261230</tag>
+    <tag>HEAD</tag>
     <url>https://github.com/meeds-io/gamification-github</url>
   </scm>
   <properties>
-    <io.meeds.social.version>8.0.0-20261230</io.meeds.social.version>
-    <io.meeds.platform-ui.version>8.0.0-20261230</io.meeds.platform-ui.version>
+    <io.meeds.social.version>8.0.x-SNAPSHOT</io.meeds.social.version>
+    <io.meeds.platform-ui.version>8.0.x-SNAPSHOT</io.meeds.platform-ui.version>
     <org.jackson.version>2.4.2</org.jackson.version>
-    <addon.meeds.gamification.version>8.0.0-20261230</addon.meeds.gamification.version>
+    <addon.meeds.gamification.version>8.0.x-SNAPSHOT</addon.meeds.gamification.version>
 
     <!-- Sonar properties -->
     <sonar.organization>meeds-io</sonar.organization>
